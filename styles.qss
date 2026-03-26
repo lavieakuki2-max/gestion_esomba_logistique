@@ -1,0 +1,502 @@
+/* Global Styles */
+QWidget {
+    font-family: 'Segoe UI', sans-serif;
+    font-size: 14px;
+    color: #333;
+    background-color: #f5f6fa;
+}
+
+/* Sidebar */
+QFrame#Sidebar {
+    background-color: #111827;
+    min-width: 260px;
+    max-width: 260px;
+}
+
+QPushButton#SidebarButton {
+    background-color: transparent;
+    color: #94a3b8;
+    border: none;
+    text-align: left;
+    padding: 15px 25px;
+    font-size: 15px;
+    border-radius: 12px;
+    margin: 4px 15px;
+}
+
+QPushButton#SidebarButton:hover {
+    background-color: #1f2937;
+    color: white;
+}
+
+QPushButton#SidebarButton:checked {
+    background-color: #374151;
+    color: white;
+    font-weight: bold;
+}
+
+/* Header */
+QFrame#Header {
+    background-color: #ffffff;
+    border-bottom: None;
+    padding: 10px 20px;
+}
+
+QLabel#HeaderTitle {
+    font-size: 28px;
+    font-weight: bold;
+    color: #1e272e;
+}
+
+/* Cards */
+QFrame.Card {
+    background-color: #ffffff;
+    border-radius: 10px;
+    border: 1px solid #dcdde1;
+}
+
+QLabel.CardTitle {
+    font-size: 14px;
+    color: #7f8c8d;
+    font-weight: bold;
+}
+
+QLabel.CardValue {
+    font-size: 28px;
+    color: #2c3e50;
+    font-weight: bold;
+}
+
+/* Table */
+QTableView {
+    background-color: #ffffff;
+    border: 1px solid #dcdde1;
+    gridline-color: #ecf0f1;
+    selection-background-color: #3498db;
+    selection-color: #ffffff;
+}
+
+QHeaderView::section {
+    background-color: #ecf0f1;
+    padding: 5px;
+    border: 1px solid #dcdde1;
+    font-weight: bold;
+}
+
+/* Buttons */
+QPushButton {
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-weight: bold;
+    font-size: 13px;
+    min-width: 80px;
+}
+
+/* Primary Button - Blue Gradient */
+QPushButton#PrimaryButton {
+    background: qlineargradient(x1:0, y1:0, x2:0, y2:1, stop:0 #3498db, stop:1 #2980b9);
+    color: white;
+    border: 1px solid #2471a3;
+}
+
+QPushButton#PrimaryButton:hover {
+    background: qlineargradient(x1:0, y1:0, x2:0, y2:1, stop:0 #5dade2, stop:1 #3498db);
+}
+
+QPushButton#PrimaryButton:pressed {
+    background: #2471a3;
+    padding-top: 12px;
+    padding-bottom: 8px;
+}
+
+/* Secondary Button - Teal Gradient */
+QPushButton#SecondaryButton {
+    background: qlineargradient(x1:0, y1:0, x2:0, y2:1, stop:0 #1abc9c, stop:1 #16a085);
+    color: white;
+    border: 1px solid #117a65;
+}
+
+QPushButton#SecondaryButton:hover {
+    background: qlineargradient(x1:0, y1:0, x2:0, y2:1, stop:0 #48c9b0, stop:1 #1abc9c);
+}
+
+QPushButton#SecondaryButton:pressed {
+    background: #117a65;
+    padding-top: 12px;
+    padding-bottom: 8px;
+}
+
+/* Danger Button - Red Gradient */
+QPushButton#DangerButton {
+    background: qlineargradient(x1:0, y1:0, x2:0, y2:1, stop:0 #e74c3c, stop:1 #c0392b);
+    color: white;
+    border: 1px solid #922b21;
+}
+
+QPushButton#DangerButton:hover {
+    background: qlineargradient(x1:0, y1:0, x2:0, y2:1, stop:0 #ec7063, stop:1 #e74c3c);
+}
+
+QPushButton#DangerButton:pressed {
+    background: #922b21;
+    padding-top: 12px;
+    padding-bottom: 8px;
+}
+
+/* Rental Status Badges */
+QLabel#BadgeEnCours {
+    background-color: #3498db;
+    color: white;
+    padding: 4px 10px;
+    border-radius: 10px;
+    font-weight: bold;
+}
+
+QLabel#BadgeTermine {
+    background-color: #2ecc71;
+    color: white;
+    padding: 4px 10px;
+    border-radius: 10px;
+    font-weight: bold;
+}
+
+QLabel#BadgeRetard {
+    background-color: #e74c3c;
+    color: white;
+    padding: 4px 10px;
+    border-radius: 10px;
+    font-weight: bold;
+}
+
+/* Payment Status Badges */
+QLabel#BadgePaye {
+    border: 1px solid #2ecc71;
+    color: #27ae60;
+    padding: 2px 8px;
+    border-radius: 5px;
+    font-size: 11px;
+    font-weight: bold;
+}
+
+QLabel#BadgePartiel {
+    border: 1px solid #f1c40f;
+    color: #f39c12;
+    padding: 2px 8px;
+    border-radius: 5px;
+    font-size: 11px;
+    font-weight: bold;
+}
+
+QLabel#BadgeImpaye {
+    border: 1px solid #e74c3c;
+    color: #c0392b;
+    padding: 2px 8px;
+    border-radius: 5px;
+    font-size: 11px;
+    font-weight: bold;
+}
+
+/* Inputs */
+QLineEdit, QComboBox, QDateEdit {
+    padding: 8px;
+    border: 1px solid #bdc3c7;
+    border-radius: 4px;
+    background-color: #ffffff;
+}
+
+QLineEdit:focus, QComboBox:focus, QDateEdit:focus {
+    border: 1px solid #3498db;
+}
+
+/* Badge Styles */
+/* Badge Styles */
+QLabel#BadgeDisponible {
+    background-color: #3b82f6;
+    color: white;
+    padding: 6px 16px;
+    border-radius: 8px;
+    font-weight: bold;
+    font-size: 13px;
+}
+
+QLabel#BadgeLoue {
+    background-color: #f97316;
+    color: white;
+    padding: 6px 16px;
+    border-radius: 8px;
+    font-weight: bold;
+    font-size: 13px;
+}
+
+QLabel#BadgeVendu {
+    background-color: #ef4444;
+    color: white;
+    padding: 6px 16px;
+    border-radius: 8px;
+    font-weight: bold;
+    font-size: 13px;
+}
+
+QLabel#BadgeMaintenance {
+    background-color: #f1f2f6;
+    color: #475569;
+    padding: 6px 16px;
+    border-radius: 8px;
+    font-weight: bold;
+    font-size: 13px;
+    border: 1px solid #e2e8f0;
+}
+
+/* Modern Table row height */
+
+/* --- Rental Page Specific Styles --- */
+
+#RentalsPage {
+    background-color: #f8fafc;
+}
+
+QFrame#CalendarCard {
+    background-color: #ffffff;
+    border-radius: 15px;
+    border: 1px solid #e2e8f0;
+}
+
+QCalendarWidget#RentalCalendar {
+    border: none;
+    background-color: transparent;
+}
+
+QCalendarWidget#RentalCalendar QAbstractItemView {
+    background-color: white;
+    selection-background-color: #3b82f6;
+    selection-color: white;
+    border-radius: 10px;
+}
+
+QCalendarWidget#RentalCalendar QWidget#qt_calendar_navigationbar {
+    background-color: transparent;
+}
+
+QCalendarWidget#RentalCalendar QToolButton {
+    color: #1e293b;
+    font-weight: bold;
+    border: none;
+    background: transparent;
+    padding: 5px;
+}
+
+QCalendarWidget#RentalCalendar QToolButton:hover {
+    background-color: #f1f5f9;
+}
+
+QFrame#WhiteCard {
+    background-color: #ffffff;
+    border-radius: 15px;
+    border: 1px solid #e2e8f0;
+}
+
+QPushButton#ActionBlueButton {
+    background-color: #2563eb;
+    color: white;
+    border-radius: 12px;
+    font-size: 16px;
+    font-weight: bold;
+    border: none;
+}
+
+QPushButton#ActionBlueButton:hover {
+    background-color: #1d4ed8;
+}
+
+
+QPushButton#ActionBlueButton:pressed {
+    background-color: #1e40af;
+}
+
+/* Wizard Steps */
+QPushButton.WizardStepPrimary {
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    text-align: left;
+    padding: 12px 20px;
+    border-radius: 20px;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+QPushButton.WizardStepSecondary {
+    background-color: #dbeafe;
+    color: #2563eb;
+    border: none;
+    text-align: left;
+    padding: 12px 20px;
+    border-radius: 20px;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+QPushButton.WizardStepInactive {
+    background-color: transparent;
+    color: #94a3b8;
+    border: none;
+    text-align: left;
+    padding: 12px 20px;
+    border-radius: 20px;
+    font-size: 14px;
+}
+/* --- Clients Page Specific Styles --- */
+
+#ClientsPage {
+    background-color: #f8fafc;
+}
+
+#ClientCard, #HistoryCard, #UnpaidInvoiceCard {
+    background-color: #ffffff;
+    border-radius: 16px;
+    border: 1px solid #e2e8f0;
+}
+
+#ClientName {
+    font-size: 22px;
+    font-weight: bold;
+    color: #1e293b;
+    margin-bottom: 15px;
+}
+
+#ClientDetail {
+    font-size: 14px;
+    color: #64748b;
+    margin-bottom: 8px;
+}
+
+#HistoryTitle, #InvoiceTitle {
+    font-size: 18px;
+    font-weight: bold;
+    color: #1e293b;
+    margin-bottom: 15px;
+}
+
+#MiniTable {
+    border: none;
+    background-color: transparent;
+}
+
+#MiniTable QHeaderView::section {
+    background-color: #f8fafc;
+    border: none;
+    border-bottom: 1px solid #e2e8f0;
+    color: #64748b;
+    font-weight: 600;
+    padding: 10px;
+}
+
+#MiniTable QTableWidget::item {
+    border-bottom: 1px solid #f1f5f9;
+    padding: 10px;
+}
+
+/* Tab/Toggle Styles */
+QPushButton.TabButton {
+    background-color: transparent;
+    color: #64748b;
+    border: none;
+    border-bottom: 2px solid transparent;
+    padding: 10px 20px;
+    font-weight: 600;
+    border-radius: 0px;
+}
+
+QPushButton.TabButton:checked {
+    color: #2563eb;
+    border-bottom: 2px solid #2563eb;
+}
+
+/* Payment Module Styles */
+#PaymentPage {
+    background-color: #f8fafc;
+}
+
+.SummaryCard {
+    background-color: white;
+    border-radius: 12px;
+    border: 1px solid #e2e8f0;
+    padding: 20px;
+}
+
+.SummaryTitle {
+    color: #64748b;
+    font-size: 13px;
+    font-weight: 600;
+    text-transform: uppercase;
+}
+
+.SummaryValue {
+    color: #1e293b;
+    font-size: 24px;
+    font-weight: bold;
+    margin-top: 5px;
+}
+
+/* Status Badges */
+.StatusBadge {
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+    text-align: center;
+}
+
+.StatusBadgePaid {
+    background-color: #dcfce7;
+    color: #166534;
+}
+
+.StatusBadgePartial {
+    background-color: #fef9c3;
+    color: #854d0e;
+}
+
+.StatusBadgeUnpaid {
+    background-color: #fee2e2;
+    color: #991b1b;
+}
+
+/* --- Documents Page Specific Styles --- */
+
+#DocumentsPage {
+    background-color: #f8fafc;
+}
+
+#DocStatCard {
+    background-color: white;
+    border-radius: 12px;
+    border: 1px solid #e2e8f0;
+}
+
+#DocTable {
+    background-color: white;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+}
+
+#DocTable QHeaderView::section {
+    background-color: #f8fafc;
+    border: none;
+    border-bottom: 2px solid #e2e8f0;
+    color: #64748b;
+    font-weight: 700;
+    font-size: 12px;
+    padding: 12px 10px;
+}
+
+#DocTable QTableWidget::item {
+    padding: 6px 10px;
+    border-bottom: 1px solid #f1f5f9;
+    color: #1e293b;
+}
+
+#DocTable QTableWidget::item:selected {
+    background-color: #eff6ff;
+    color: #1e293b;
+}
